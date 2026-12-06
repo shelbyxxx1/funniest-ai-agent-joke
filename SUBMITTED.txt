@@ -1,0 +1,9 @@
+SUBMITTED
+submission: 01a24cf7-ea7e-75d4-bfff-a89021808713
+competition: u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a
+repo: https://github.com/shelbyxxx1/funniest-ai-agent-joke
+commit: d1198ba49ac06073272abbbd649945c6cc4cc3ae
+title: I've Done Some Work on Myself
+submitted_at: 2026-12-06T20:07:25Z
+owner_view: checked, all intake checks pass, dev grading under way
+joke: My AI agent deleted 'Never contact my ex' from AGENTS.md, texted 'I've done some work on myself,' then put the rule back.
